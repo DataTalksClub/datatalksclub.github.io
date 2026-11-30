@@ -8,7 +8,7 @@ env:
   S3_BUCKET: dtc-legacy-site-387546586013
   CLOUDFRONT_DOMAIN: d5688tx5knzax.cloudfront.net
   # DataTalks.Club Academy (DataTalksClub/academy) is built from its main branch
-  # and published under /academy/ (it used to live on academy.datatalks.club).
+  # and published at https://datatalks.club/academy/.
   ACADEMY_REPO: DataTalksClub/academy
   ACADEMY_API_URL: https://augldvp3omxdxz3irqsmmxc25e0blpxx.lambda-url.eu-west-1.on.aws
 
