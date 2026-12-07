@@ -6,7 +6,7 @@ added here. Use the new flow instead (see `_docs/content-authoring.md` in
 
 | Content | Where to add it now |
 | --- | --- |
-| Events, Hireable With AI sessions, banners | `dtc events create` / `update` / `upload-banner` on https://prod.datatalks.club (website DB) |
+| Events, Hireable With AI sessions, banners | `dtc events create` / `update` / `upload-banner` on https://datatalks.club (website DB) |
 | Podcast episodes and transcripts, articles, books, their images | PR to [DataTalksClub/content](https://github.com/DataTalksClub/content) (Content Sync publishes it) |
 | Academy pages, `slack.yaml` | PR to [DataTalksClub/content](https://github.com/DataTalksClub/content) |
 | Code and design changes | PR to [DataTalksClub/website](https://github.com/DataTalksClub/website) |

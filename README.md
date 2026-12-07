@@ -1,6 +1,6 @@
 > **New content is authored on the new DataTalks.Club site, not here.**
 > This repository is the old static site and stays online until the DNS flip; nothing is deleted or archived.
-> Events and Hireable With AI sessions: `dtc events ...` on https://prod.datatalks.club.
+> Events and Hireable With AI sessions: `dtc events ...` on https://datatalks.club.
 > Podcast episodes, articles, books, images, Academy pages: PRs to [DataTalksClub/content](https://github.com/DataTalksClub/content).
 > Code: [DataTalksClub/website](https://github.com/DataTalksClub/website) (`_docs/content-authoring.md`).
 
