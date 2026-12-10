@@ -13,22 +13,8 @@ Join our vibrant community of data science professionals, machine learning engin
 
 <section class="join-instructions" aria-labelledby="join-heading">
   <h2 id="join-heading" class="sr-only">How to Join</h2>
-  <p>To join our Slack community, write your email and click on the "Join" button.</p>
-  
-  {% include subscribe.html subscribe="false" %}
-  
-  <div class="join-steps">
-    <ol>
-      <li>You will receive an invite link via email</li>
-      <li>Click on the invite link to finish registration in Slack</li>
-      <li>Start participating in our community discussions!</li>
-    </ol>
-  </div>
-  
-  <div class="troubleshooting">
-    <p><strong>Need help?</strong> If you haven't received an invite, or the invite link doesn't work, <a href="https://airtable.com/shrhUBN51Jy10fjJq" target="_blank" rel="noopener noreferrer">fill in this form</a> and we'll add you to Slack manually. We check the form once per day.</p>
-  </div>
-  
+  <p><a href="https://datatalks.club/slack">Request access to DataTalks.Club Slack</a> or check your existing request.</p>
+
   <div class="guidelines-notice">
     <p>When participating in discussions, please follow <a href="/slack/guidelines.html">our community guidelines</a>.</p>
   </div>
